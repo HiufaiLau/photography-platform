@@ -1,4 +1,4 @@
-# Still — Photography portfolio + headless CMS
+# Photography portfolio + headless CMS
 
 **Status:** Local runnable MVP. Public deployment requires your Vercel and AWS accounts; no production URL is created by downloading these files.
 
